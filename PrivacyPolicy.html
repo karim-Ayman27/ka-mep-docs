@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KA MEP for Revit - Privacy Policy</title>
+<style>
+  body { margin:0; font-family:"Segoe UI", Arial, sans-serif; color:#1F2933; line-height:1.6; }
+  header { background:#1B2A41; color:#fff; padding:26px 32px 20px; }
+  header h1 { margin:0 0 4px; font-size:26px; }
+  header p { margin:0; color:#C9D6E6; }
+  main { max-width:900px; margin:0 auto; padding:10px 32px 48px; }
+  h2 { margin:30px 0 8px; font-size:20px; color:#1B2A41; border-top:3px solid #12A89D; padding-top:8px; }
+  ul { margin:6px 0 10px 22px; padding:0; }
+  li { margin:4px 0; }
+  table { border-collapse:collapse; width:100%; font-size:14px; margin:8px 0 12px; }
+  th, td { border:1px solid #D9DEE5; padding:6px 9px; text-align:left; vertical-align:top; }
+  th { background:#F4F6F8; }
+  code { background:#F4F6F8; padding:1px 5px; border-radius:4px; font-size:13px; }
+  .muted { color:#52606D; font-size:14px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>KA MEP for Revit &ndash; Privacy Policy</h1>
+  <p>Effective 2 December 2026. Applies to KA MEP for Autodesk Revit 2022&ndash;2027, version 4.0.8 and later.</p>
+</header>
+<main>
+<h2>Summary</h2>
+<ul>
+  <li>KA MEP runs inside Autodesk Revit on your computer. It has no user accounts, no licence server, no advertising and no telemetry or usage analytics.</li>
+  <li>KA MEP does not send your models, drawings or any personal data over the internet.</li>
+  <li>The only way data leaves your computer through KA MEP is the optional <b>Claude Desktop connection</b>, which you start yourself, after agreeing to it, and can stop at any time.</li>
+</ul>
+
+<h2>What KA MEP reads and why</h2>
+<p>To do the task you start, a tool reads the open Revit project and, where the tool says so, its loaded links: elements, their categories, types, parameters, geometry and locations, views, sheets and warnings. Some tools also read files you choose (DWG/DXF drawings, HTML clash reports, family files, family packages). This data is processed in memory on your computer and is not stored or sent elsewhere unless a section below says so.</p>
+
+<h2>What KA MEP stores on your computer</h2>
+<table>
+  <tr><th>Where</th><th>What</th><th>Kept until</th></tr>
+  <tr><td>Folders you choose</td><td>Excel reports, PDF/DWG sheet exports, saved Claude configuration snippets</td><td>You delete them</td></tr>
+  <tr><td><code>Documents\KA MEP</code></td><td>Families made by Family Creator and Family Downgrader</td><td>You delete them</td></tr>
+  <tr><td>Next to a family you export</td><td>Family Downgrader packages (<code>.kafam</code>)</td><td>You delete them</td></tr>
+  <tr><td><code>%LOCALAPPDATA%\KAMEP</code></td><td>Settings (including your Claude connection agreement), copies of the help page and this policy, and the temporary Claude connection file with a local session token (readable only by your Windows account)</td><td>You delete them; the connection file is replaced on every new connection</td></tr>
+  <tr><td>Windows temporary folder (<code>%TEMP%</code>)</td><td>Working copies of drawings converted for DWG Exploder, and short-lived files of Family Downgrader</td><td>Windows temporary-file clean-up, or you delete them</td></tr>
+</table>
+<p>None of these files contain data about you beyond what is in your own projects and drawings. Uninstalling KA MEP removes the program files; the files above stay so your work is not lost. Delete the folders to remove them.</p>
+
+<h2>Programs KA MEP starts on your computer</h2>
+<p>DWG Exploder can start AutoCAD's console (<code>accoreconsole.exe</code>) or the ODA File Converter, if they are installed, to save a copy of a drawing as DXF. They run locally on the copy; KA MEP gives them no network access and sends them nothing else.</p>
+
+<h2>Optional: Claude Desktop connection (MCP)</h2>
+<ul>
+  <li><b>What it does.</b> When you open <i>Claude MCP</i> and choose <b>Enable</b>, Claude Desktop (an application by Anthropic that you install and sign in to yourself) can ask KA MEP for data of the open project &mdash; element names, categories, types, parameters, locations, selection, sheets and warnings &mdash; and, only as your access setting allows (read only, ask before each change, or automatic), change the model.</li>
+  <li><b>Where the data goes.</b> The data Claude asks for is returned to your Claude conversation. Claude Desktop sends it to Anthropic, which processes it under your agreement with Anthropic and Anthropic's privacy policy. KA MEP has no access to your Claude account and receives nothing from Anthropic except Claude's requests.</li>
+  <li><b>How it connects.</b> KA MEP and Claude Desktop talk through a helper program on your computer and a loopback connection protected by a session token; nothing is opened to your network or the internet by KA MEP.</li>
+  <li><b>Consent.</b> KA MEP asks for your agreement before the first connection. Each connection starts only when you choose Enable, and ends when you choose Stop, close the window or close the project.</li>
+  <li><b>Withdrawing consent.</b> Stop the connection, remove the <code>ka-mep-revit-&lt;year&gt;</code> entry from Claude Desktop's configuration, and delete <code>%LOCALAPPDATA%\KAMEP\Settings\claude-consent-1.txt</code>; KA MEP will ask again before any new connection. To delete data already sent to Claude, use the deletion options of your Claude account.</li>
+</ul>
+
+<h2>Third parties</h2>
+<p>KA MEP does not sell, rent or share your data with anyone, and includes no third-party analytics, advertising or tracking components. The Autodesk App Store handles the download and any purchase under Autodesk's own privacy statement. If you use the Claude connection, the data you ask Claude to use is handled by Anthropic as described above; KA MEP shares nothing with Anthropic itself.</p>
+
+<h2>Children</h2>
+<p>KA MEP is a professional engineering tool and is not directed at children.</p>
+
+<h2>Changes and contact</h2>
+<p>Changes to this policy are published with new versions of KA MEP, with a new effective date. For questions or requests about privacy, use the support contact on the KA MEP page of the Autodesk App Store.</p>
+<p class="muted">KA MEP by Karim Ayman. Autodesk and Revit are registered trademarks of Autodesk, Inc. Claude and Anthropic are trademarks of Anthropic, PBC.</p>
+</main>
+</body>
+</html>
