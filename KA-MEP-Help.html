@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KA MEP for Revit - Help</title>
+<style>
+  :root { --navy:#1B2A41; --blue:#2B7BD6; --teal:#12A89D; --amber:#F59E0B; --ink:#1F2933; --muted:#52606D; --line:#D9DEE5; --soft:#F4F6F8; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:"Segoe UI", Arial, sans-serif; color:var(--ink); line-height:1.55; background:#fff; }
+  header { background:var(--navy); color:#fff; padding:28px 32px 22px; }
+  header h1 { margin:0 0 4px; font-size:28px; letter-spacing:.2px; }
+  header p { margin:0; color:#C9D6E6; }
+  main { max-width:980px; margin:0 auto; padding:8px 32px 48px; }
+  nav { background:var(--soft); border:1px solid var(--line); border-radius:10px; padding:14px 18px; margin:22px 0; columns:2; column-gap:28px; }
+  nav a { display:block; padding:2px 0; color:var(--blue); text-decoration:none; break-inside:avoid; }
+  nav a:hover { text-decoration:underline; }
+  h2 { margin:34px 0 8px; padding-top:8px; border-top:3px solid var(--teal); font-size:22px; color:var(--navy); }
+  h3 { margin:22px 0 4px; font-size:17px; color:var(--navy); }
+  .where { color:var(--muted); font-size:14px; margin:0 0 6px; }
+  ol, ul { margin:6px 0 10px 22px; padding:0; }
+  li { margin:3px 0; }
+  .note { border-left:4px solid var(--amber); background:#FFF8EB; padding:8px 12px; margin:10px 0; border-radius:0 6px 6px 0; }
+  table { border-collapse:collapse; width:100%; margin:8px 0 14px; font-size:14px; }
+  th, td { border:1px solid var(--line); padding:6px 9px; text-align:left; vertical-align:top; }
+  th { background:var(--soft); }
+  code { background:var(--soft); padding:1px 5px; border-radius:4px; font-size:13px; }
+  footer { color:var(--muted); font-size:13px; border-top:1px solid var(--line); margin-top:40px; padding-top:12px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>KA MEP for Autodesk Revit</h1>
+  <p>MEP quantities, calculations, annotation, drawing conversion and model tools. Revit 2022 to 2027.</p>
+</header>
+<main>
+<nav>
+  <a href="#start">Getting started</a>
+  <a href="#workspace">Workspace and Claude Desktop</a>
+  <a href="#quantities">Quantities: pipes, ducts, cable trays, conduits</a>
+  <a href="#annotation">Annotation: Tag Assistant, Auto Dimensions</a>
+  <a href="#hvac">HVAC: HVAC Spaces, ESP Calculator</a>
+  <a href="#fire">Fire Fighting: Hydraulic Calc</a>
+  <a href="#sheets">Sheets: Sheet Parameters, Sheet Export</a>
+  <a href="#model">Model: DWG Exploder, CAD to BIM, Pipe Slope, Clash Manager, Family Creator, Model Review</a>
+  <a href="#tools">Tools: Element ID, Auto Support, Family Downgrader</a>
+  <a href="#claude">Claude Desktop connection (MCP)</a>
+  <a href="#requirements">Requirements and compatibility</a>
+  <a href="#install">Install, update and uninstall</a>
+  <a href="#privacy">Privacy</a>
+  <a href="#support">Support and known limitations</a>
+</nav>
+
+<h2 id="start">Getting started</h2>
+<p>After installation, start Revit and open the <b>KA MEP</b> ribbon tab. The tools are grouped in panels: Workspace, Quantities, Electrical, Annotation, HVAC, Fire Fighting, Sheets, Model, Tools and About. Hover a button for a description; press <b>F1</b> on any KA MEP button to open this page.</p>
+<ul>
+  <li>Most tools open a window that can stay open while you keep working in Revit. Changes to the model are made through Revit and each operation is one <b>Undo</b> step.</li>
+  <li>Tools that change the model show a preview or review list first; nothing changes until you confirm.</li>
+  <li>Lengths on paper (offsets, text sizes) are in millimetres and follow the view scale.</li>
+  <li><b>Info</b> (About panel) shows the version and build, and links to this help page and the privacy policy.</li>
+</ul>
+
+<h2 id="workspace">Workspace</h2>
+<h3>KA MEP workspace</h3>
+<p class="where">KA MEP &rarr; Workspace &rarr; KA MEP</p>
+<p>One window with a card for every tool. Open any tool from its card. It also works without an open project (for Family Creator, Family Downgrader and Info).</p>
+<h3>Claude MCP</h3>
+<p class="where">KA MEP &rarr; Workspace &rarr; Claude MCP</p>
+<p>Connects Claude Desktop to the open project. See <a href="#claude">Claude Desktop connection</a>.</p>
+
+<h2 id="quantities">Quantities</h2>
+<h3>Pipe Takeoff and Duct Takeoff</h3>
+<p class="where">KA MEP &rarr; Quantities</p>
+<ol>
+  <li>Open the tool in a project with pipes or ducts.</li>
+  <li>Filter by system, type, level or parameters; equal sizes are grouped.</li>
+  <li>Review lengths, sizes, fittings and (for ducts) measured areas.</li>
+  <li>Export the details and size totals to a formatted Excel workbook.</li>
+</ol>
+<h3>Cable Tray Takeoff and Conduit Takeoff</h3>
+<p class="where">KA MEP &rarr; Electrical</p>
+<p>Filter cable trays or conduits and their fittings, group matching sizes and export the quantities to Excel.</p>
+
+<h2 id="annotation">Annotation</h2>
+<h3>Tag Assistant</h3>
+<p class="where">KA MEP &rarr; Annotation &rarr; Tag Assistant</p>
+<ol>
+  <li>Select the elements (or tags) in the view, then open Tag Assistant.</li>
+  <li>Choose the tag family and type per category, the placement pattern (Near elements is recommended), the offset and the distance and count limits.</li>
+  <li>Review the elements, then place the tags. <b>Arrange existing tags</b> brings far tags back near their elements.</li>
+</ol>
+<h3>Auto Dimensions</h3>
+<p class="where">KA MEP &rarr; Annotation &rarr; Auto Dimensions</p>
+<ol>
+  <li>Open a plan, section or elevation and open Auto Dimensions.</li>
+  <li><b>What to dimension:</b> Pick in model&hellip; (click <b>Finish</b> on Revit's Options Bar when done; Esc cancels the picking), a whole system, or everything visible.</li>
+  <li><b>How they look:</b> Measure (Lengths along the run, Spacing, Nearest Grid, Width), the dimension type, text size and colour, and the distance from the element.</li>
+  <li>The list of dimensions is planned at once. Uncheck any you do not want, then <b>Create</b>.</li>
+</ol>
+<p>Lengths along the run make one chain dimension through each run and its fittings, close to the element, with the numbers kept clear of tags. Sloped runs (for example drainage) are measured as seen in the view. A text size or colour makes a copy of the dimension type; the original type is not changed.</p>
+
+<h2 id="hvac">HVAC</h2>
+<h3>HVAC Spaces</h3>
+<p class="where">KA MEP &rarr; HVAC &rarr; HVAC Spaces</p>
+<ol>
+  <li>Open an MEP project with Spaces and load the architectural Revit link. Check its position and Phase Mapping.</li>
+  <li>Choose the spaces to include, the phase and the sources (loaded links, current model floors and ceilings).</li>
+  <li>Scan: each space gets its room name and number, area and sampled floor-to-ceiling or slab clear heights.</li>
+  <li>Export the formatted Excel report.</li>
+</ol>
+<h3>ESP Calculator</h3>
+<p class="where">KA MEP &rarr; HVAC &rarr; ESP Calculator</p>
+<ol>
+  <li>Click <b>Pick fan / AHU</b> and select the unit (or the first duct at its outlet).</li>
+  <li>Each side connected to the unit (supply, return, exhaust) is read: ducts, fittings, accessories and air terminals with their flows.</li>
+  <li>Check the sides to include, enter catalogue pressure drops for terminals and accessories, add items that are not modelled and a safety factor.</li>
+  <li>Read the external static pressure of the critical path and export it to Excel. The unit itself is not counted. Read only.</li>
+</ol>
+
+<h2 id="fire">Fire Fighting</h2>
+<h3>Hydraulic Calc</h3>
+<p class="where">KA MEP &rarr; Fire Fighting &rarr; Hydraulic Calc</p>
+<ol>
+  <li>Choose <b>Most remote sprinklers</b> (NFPA 13) or <b>Most remote hose cabinet</b> (NFPA 14).</li>
+  <li>Click <b>Select in Revit&hellip;</b> and select the remote-area sprinklers or the cabinet, then Finish.</li>
+  <li>KA MEP follows the pipes to the start of the network (the open end, or the pump / tank connection of the largest pipe) and calculates at once: the flow and the pressure / head needed at the start, in bar and metres of water.</li>
+  <li>Adjust the hazard (density and area), the cabinet class, K-factors, C-factors and fittings; optionally add a water supply test. Export the Excel report.</li>
+</ol>
+<p>Hazen-Williams with tree, loop and grid networks. <b>Change start pipe&hellip;</b> picks another start. Read only.</p>
+
+<h2 id="sheets">Sheets</h2>
+<h3>Sheet Parameters</h3>
+<p class="where">KA MEP &rarr; Sheets &rarr; Sheet Parameters</p>
+<p>Review sheet instance parameters, edit one or many sheets, check the pending changes and apply them in one step. Existing project revisions can be added to selected sheets. Computed or read-only values are shown but protected.</p>
+<h3>Sheet Export</h3>
+<p class="where">KA MEP &rarr; Sheets &rarr; Sheet Export</p>
+<p>Select sheets, build the file names from sheet parameters and publish PDF and DWG files.</p>
+
+<h2 id="model">Model</h2>
+<h3>DWG Exploder</h3>
+<p class="where">KA MEP &rarr; Model &rarr; DWG Exploder</p>
+<ol>
+  <li>Open a plan or drafting view with a linked or imported DWG and click Read.</li>
+  <li>Keep <b>From the original drawing</b>: a copy of the DWG is saved as DXF in the background with an installed AutoCAD or the free ODA File Converter, or choose a DXF with Browse. Every object and text of the drawing is read.</li>
+  <li>Choose the layers, then Apply. Lines, arcs, polylines, splines, hatch outlines, blocks, tables and leaders become detail lines; texts become text notes.</li>
+  <li><b>Delete the CAD after exploding</b> (on by default) removes the link afterwards in its own Undo step.</li>
+</ol>
+<div class="note">Texts need AutoCAD or the ODA File Converter on the computer, or a DXF of the drawing. Without them KA MEP uses the lines Revit can see.</div>
+<h3>CAD to BIM</h3>
+<p class="where">KA MEP &rarr; Model &rarr; CAD to BIM</p>
+<p>Turns a CAD drawing (a DXF saved from AutoCAD) into Revit pipes and ducts: single lines, or two outlines with a centre line, with the sizes written next to them or the drawn width, plus elbows, tees and reducers. Valve blocks go into the pipes at the pipe size. Preview first; one Undo.</p>
+<h3>Pipe Slope</h3>
+<p class="where">KA MEP &rarr; Model &rarr; Pipe Slope</p>
+<ol>
+  <li>Select pipes and open Pipe Slope; choose selected pipes only or whole connected systems.</li>
+  <li>Enter the slope in percent and the outlet (lowest point, or a pipe you pick).</li>
+  <li>Analyse: the table shows the current and new slope and level change of every pipe; backfalls and conflicts are marked. Apply keeps the fittings connected. One Undo.</li>
+</ol>
+<h3>Clash Manager</h3>
+<p class="where">KA MEP &rarr; Model &rarr; Clash Manager</p>
+<p>Import an HTML clash report from Revit Interference Check or Navisworks, map each element to the host model or its link, open a focused 3D view of a clash, refresh the hard-clash status and export the review to Excel.</p>
+<h3>Family Creator</h3>
+<p class="where">KA MEP &rarr; Model &rarr; Family Creator</p>
+<p>Describe a valve, fitting, device or pump in English or Arabic (for example "grooved butterfly valve 4 inch with tamper switch"). KA MEP builds a parametric LOD 300 family from its catalogue library: every catalogue size in one family, pipe connectors that follow the size and the catalogue data filled in. The family is saved to <code>Documents\KA MEP\Families</code> and loaded into the project.</p>
+<h3>Model Review &amp; Cleanup</h3>
+<p class="where">KA MEP &rarr; Model &rarr; Model Review &amp; Cleanup</p>
+<p>Reviews CAD imports and links, views not placed on sheets, potential duplicates and Revit warnings with a review score. Select findings in Revit, or preview the cleanup of eligible items before anything is deleted.</p>
+
+<h2 id="tools">Tools</h2>
+<h3>Element ID</h3>
+<p class="where">KA MEP &rarr; Tools &rarr; Element ID</p>
+<p>Shows the ID, unique ID, category, family and type, level and workset of elements in this model or inside linked models. Pick, use the selection, or find by ID; zoom to, select and copy the IDs. Read only.</p>
+<h3>Auto Support</h3>
+<p class="where">KA MEP &rarr; Tools &rarr; Auto Support</p>
+<ol>
+  <li>Choose ducts, pipes or cable trays: the selection, elements you pick, or all in the active view.</li>
+  <li>Choose the spacing standard for each (SMACNA, MSS SP-58, NFPA 13, IPC, NEMA VE 2) or a manual spacing.</li>
+  <li>Preview, then create: trapeze or clevis hangers with rods up to the slab or beam above (also in linked models), with an anchor or beam clamp. One Undo.</li>
+</ol>
+<h3>Family Downgrader</h3>
+<p class="where">KA MEP &rarr; Tools &rarr; Family Downgrader</p>
+<ol>
+  <li>In the newer Revit (where the family was saved), use <b>Export</b>: a <code>.kafam</code> package with the shape, parameters, types and connectors is written next to the family.</li>
+  <li>In the older Revit, choose the family or its package: the family is rebuilt, saved to <code>Documents\KA MEP\Families\Downgraded</code> and loaded with its types and parameters.</li>
+</ol>
+<p>Both Revit versions need KA MEP. Without a package the types and values come across with a box for the shape.</p>
+
+<h2 id="claude">Claude Desktop connection (MCP)</h2>
+<p>KA MEP can let <b>Claude Desktop</b> (by Anthropic, installed separately) read the open Revit project and, when you allow it, change it.</p>
+<ol>
+  <li>Open the project and click <b>KA MEP &rarr; Workspace &rarr; Claude MCP</b>.</li>
+  <li>Choose <b>Enable</b>. The first time, KA MEP explains what Claude can read and where that data goes, and asks for your agreement.</li>
+  <li>Click <b>Save Claude config&hellip;</b>, then merge the <code>mcpServers</code> entry of the saved file into Claude Desktop's configuration (Settings &rarr; Developer &rarr; Edit Config) and restart Claude Desktop.</li>
+  <li>Keep the KA MEP connection window open while you use Claude. Stop or close it to end the connection.</li>
+</ol>
+<table>
+  <tr><th>Model changes by Claude</th><th>What happens</th></tr>
+  <tr><td>Read only</td><td>Claude can only read. Change requests are refused.</td></tr>
+  <tr><td>Ask before each change (default)</td><td>Every change opens an approval window in Revit with the details. Nothing changes until you choose Approve.</td></tr>
+  <tr><td>Apply changes automatically</td><td>Claude changes the model directly. Each change is one Undo step.</td></tr>
+</table>
+<p>The connection between KA MEP and Claude Desktop stays on this computer (a local helper program and a loopback connection with a session token). The data Claude asks for is sent to your Claude conversation, processed by Anthropic under your Claude account terms. The App Store edition has no tool that runs scripts or code.</p>
+
+<h2 id="requirements">Requirements and compatibility</h2>
+<ul>
+  <li>Autodesk Revit 2022 (with the 2022.1 update or later), 2023, 2024, 2025, 2026 or 2027 on 64-bit Windows 10 or 11.</li>
+  <li>Excel reports are written as .xlsx files; Microsoft Excel is not needed to create them.</li>
+  <li>Optional: AutoCAD or the ODA File Converter for DWG Exploder texts; Claude Desktop for the Claude connection.</li>
+  <li>Revit 2024 or later: the ribbon icons follow the light or dark theme.</li>
+</ul>
+
+<h2 id="install">Install, update and uninstall</h2>
+<ul>
+  <li>Close Revit, run the installer from the Autodesk App Store, then start Revit: the <b>KA MEP</b> tab appears in every installed Revit 2022&ndash;2027.</li>
+  <li>If you used the separate <b>KA MEP Setup</b> installer before, uninstall it first (run the Setup EXE and choose Uninstall). Otherwise Revit finds the same add-in twice and reports a duplicate.</li>
+  <li>Updates from the App Store replace the previous version.</li>
+  <li>Uninstall from Windows <b>Settings &rarr; Apps</b> (KA MEP). Files you created stay: families in <code>Documents\KA MEP</code>, reports where you saved them and settings in <code>%LOCALAPPDATA%\KAMEP</code>, which you can delete.</li>
+</ul>
+
+<h2 id="privacy">Privacy</h2>
+<p>KA MEP works inside Revit on your computer. It does not collect usage data, has no telemetry and does not send your models anywhere. Files are written only where you choose, plus settings and logs in <code>%LOCALAPPDATA%\KAMEP</code>. The only exception is the optional Claude Desktop connection, described above. Read the full <a href="PrivacyPolicy.html">privacy policy</a>.</p>
+
+<h2 id="support">Support and known limitations</h2>
+<ul>
+  <li>Support: use the support contact on the KA MEP page of the Autodesk App Store.</li>
+  <li>Elements inside Revit links are read where a tool says so (Element ID, HVAC Spaces, Auto Support, Clash Manager) but never changed.</li>
+  <li>Auto Dimensions works on straight host pipes and ducts; risers seen end-on in a plan have no length to dimension.</li>
+  <li>DWG Exploder does not recreate hatch patterns, only their outlines.</li>
+  <li>Revit may refuse some references or placements; the tools report the reason instead of guessing.</li>
+</ul>
+
+<footer>KA MEP by Karim Ayman. Autodesk and Revit are registered trademarks of Autodesk, Inc. Claude and Anthropic are trademarks of Anthropic, PBC.</footer>
+</main>
+</body>
+</html>
